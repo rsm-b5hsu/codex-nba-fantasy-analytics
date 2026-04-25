@@ -1,0 +1,22 @@
+# Secrets / credentials
+.env
+data/yahoo_tokens.json
+
+# Generated outputs
+output/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# OS / editor cruft
+.DS_Store
+.Rhistory
+~$*.xlsx
+~$*.docx
+.ipynb_checkpoints/
